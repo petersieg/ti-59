@@ -112,6 +112,24 @@ Due to how key opcodes are stored sequentially, **manually typing numbers that c
 
 ---
 
+Here is a simple TI-59 count-up program that adds 1 to the displayed number each time you press R/S (Run/Stop).
+
+Program Steps
+
+1. Press LRN to enter Learn mode, then 2nd CP (Clear Program) so you start cleanly at step 000.
+2. Key in the program:
+	• + 1 = R/S
+	• (Optional loop version that pauses and continues on R/S: + 1 = R/S GTO 000)
+
+How to Run It
+
+1. Press LRN to return to normal calculator mode.
+2. Enter your starting number in the display (or 0 to start from 1).
+3. Press RST to point back to step 000, then press R/S to count up by 1.
+4. Press R/S again for each next count.
+
+---
+
 ## 📝 License
 
 Distributed under the MIT License. See `LICENSE` for more information.
