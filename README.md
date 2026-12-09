@@ -1,7 +1,7 @@
 # 📟 Texas Instruments TI-59C Web Simulator
 
 <p align="left">
-  <a href="https://github.com/petersieg/ti-59/" target="_blank">
+  <a href="https://github.com/petersieg/ti-59/index.html" target="_blank">
     <img src="https://shields.io/badge/LIVE_DEMO-LAUNCH_APP-5d56ff?style=for-the-badge&logo=target&logoColor=white" alt="Live Demo">
   </a>
  <a href="https://github.com/petersieg/ti-59/blob/main/LICENSE" target="_blank">
