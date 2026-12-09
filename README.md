@@ -1,5 +1,7 @@
 # 📟 Texas Instruments TI-59C Web Simulator
 
+## Enhanced by ChatGPT in 12/2026
+
 ![Bild](https://github.com/petersieg/ti-59/blob/main/index.png)
 
 A premium, high-fidelity web-based emulator of the legendary **Texas Instruments TI-59** programmable calculator. This simulator faithfully reproduces the iconic look, weight, and feel of the original hardware—including its premium golden-register layout—while driving a precise mathematical processing engine beneath the hood.
